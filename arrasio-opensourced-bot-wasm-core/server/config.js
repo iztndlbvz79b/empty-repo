@@ -170,6 +170,737 @@ module.exports = {
                 teams: 4
             }
         },
+        // Additional gamemodes
+        {
+            share_client_server: false,
+            host: process.env.ARRAS_SERVER_HOST_3006 || "localhost:3006",
+            port: 3006,
+            id: "halloween",
+
+            region: "Local",
+            serverhost: "Local",
+            location: "Localhost",
+            gamemode: ["halloween"],
+            player_cap: 80,
+
+            featured: false,
+            unlisted: false,
+            private: false,
+
+            properties: {}
+        },
+        {
+            share_client_server: false,
+            host: process.env.ARRAS_SERVER_HOST_3007 || "localhost:3007",
+            port: 3007,
+            id: "clan_wars",
+
+            region: "Local",
+            serverhost: "Local",
+            location: "Localhost",
+            gamemode: ["clan_wars"],
+            player_cap: 80,
+
+            featured: false,
+            unlisted: false,
+            private: false,
+
+            properties: {}
+        },
+        {
+            share_client_server: false,
+            host: process.env.ARRAS_SERVER_HOST_3008 || "localhost:3008",
+            port: 3008,
+            id: "duos",
+
+            region: "Local",
+            serverhost: "Local",
+            location: "Localhost",
+            gamemode: ["duos"],
+            player_cap: 80,
+
+            featured: false,
+            unlisted: false,
+            private: false,
+
+            properties: {}
+        },
+        {
+            share_client_server: false,
+            host: process.env.ARRAS_SERVER_HOST_3009 || "localhost:3009",
+            port: 3009,
+            id: "squads",
+
+            region: "Local",
+            serverhost: "Local",
+            location: "Localhost",
+            gamemode: ["squads"],
+            player_cap: 80,
+
+            featured: false,
+            unlisted: false,
+            private: false,
+
+            properties: {}
+        },
+        {
+            share_client_server: false,
+            host: process.env.ARRAS_SERVER_HOST_3010 || "localhost:3010",
+            port: 3010,
+            id: "train_wars",
+
+            region: "Local",
+            serverhost: "Local",
+            location: "Localhost",
+            gamemode: ["train_wars"],
+            player_cap: 80,
+
+            featured: false,
+            unlisted: false,
+            private: false,
+
+            properties: {}
+        },
+        {
+            share_client_server: false,
+            host: process.env.ARRAS_SERVER_HOST_3011 || "localhost:3011",
+            port: 3011,
+            id: "trios",
+
+            region: "Local",
+            serverhost: "Local",
+            location: "Localhost",
+            gamemode: ["trios"],
+            player_cap: 80,
+
+            featured: false,
+            unlisted: false,
+            private: false,
+
+            properties: {}
+        },
+        {
+            share_client_server: false,
+            host: process.env.ARRAS_SERVER_HOST_3012 || "localhost:3012",
+            port: 3012,
+            id: "open_tdm_2",
+
+            region: "Local",
+            serverhost: "Local",
+            location: "Localhost",
+            gamemode: ["open_tdm"],
+            player_cap: 80,
+
+            featured: false,
+            unlisted: false,
+            private: false,
+
+            properties: {
+                    teams: 2
+            }
+        },
+        {
+            share_client_server: false,
+            host: process.env.ARRAS_SERVER_HOST_3013 || "localhost:3013",
+            port: 3013,
+            id: "tdm_4",
+
+            region: "Local",
+            serverhost: "Local",
+            location: "Localhost",
+            gamemode: ["tdm"],
+            player_cap: 80,
+
+            featured: false,
+            unlisted: false,
+            private: false,
+
+            properties: {
+                    teams: 4
+            }
+        },
+        {
+            share_client_server: false,
+            host: process.env.ARRAS_SERVER_HOST_3014 || "localhost:3014",
+            port: 3014,
+            id: "open_tdm_4",
+
+            region: "Local",
+            serverhost: "Local",
+            location: "Localhost",
+            gamemode: ["open_tdm"],
+            player_cap: 80,
+
+            featured: false,
+            unlisted: false,
+            private: false,
+
+            properties: {
+                    teams: 4
+            }
+        },
+        {
+            share_client_server: false,
+            host: process.env.ARRAS_SERVER_HOST_3015 || "localhost:3015",
+            port: 3015,
+            id: "assault_acropolis",
+
+            region: "Local",
+            serverhost: "Local",
+            location: "Localhost",
+            gamemode: ["assault_acropolis"],
+            player_cap: 80,
+
+            featured: false,
+            unlisted: false,
+            private: false,
+
+            properties: {}
+        },
+        {
+            share_client_server: false,
+            host: process.env.ARRAS_SERVER_HOST_3016 || "localhost:3016",
+            port: 3016,
+            id: "assault_booster",
+
+            region: "Local",
+            serverhost: "Local",
+            location: "Localhost",
+            gamemode: ["assault_booster"],
+            player_cap: 80,
+
+            featured: false,
+            unlisted: false,
+            private: false,
+
+            properties: {}
+        },
+        {
+            share_client_server: false,
+            host: process.env.ARRAS_SERVER_HOST_3017 || "localhost:3017",
+            port: 3017,
+            id: "assault_bunker",
+
+            region: "Local",
+            serverhost: "Local",
+            location: "Localhost",
+            gamemode: ["assault_bunker"],
+            player_cap: 80,
+
+            featured: false,
+            unlisted: false,
+            private: false,
+
+            properties: {}
+        },
+        {
+            share_client_server: false,
+            host: process.env.ARRAS_SERVER_HOST_3018 || "localhost:3018",
+            port: 3018,
+            id: "assault_eye",
+
+            region: "Local",
+            serverhost: "Local",
+            location: "Localhost",
+            gamemode: ["assault_eye"],
+            player_cap: 80,
+
+            featured: false,
+            unlisted: false,
+            private: false,
+
+            properties: {}
+        },
+        {
+            share_client_server: false,
+            host: process.env.ARRAS_SERVER_HOST_3019 || "localhost:3019",
+            port: 3019,
+            id: "assault_line",
+
+            region: "Local",
+            serverhost: "Local",
+            location: "Localhost",
+            gamemode: ["assault_line"],
+            player_cap: 80,
+
+            featured: false,
+            unlisted: false,
+            private: false,
+
+            properties: {}
+        },
+        {
+            share_client_server: false,
+            host: process.env.ARRAS_SERVER_HOST_3020 || "localhost:3020",
+            port: 3020,
+            id: "assault_trenches",
+
+            region: "Local",
+            serverhost: "Local",
+            location: "Localhost",
+            gamemode: ["assault_trenches"],
+            player_cap: 80,
+
+            featured: false,
+            unlisted: false,
+            private: false,
+
+            properties: {}
+        },
+        {
+            share_client_server: false,
+            host: process.env.ARRAS_SERVER_HOST_3021 || "localhost:3021",
+            port: 3021,
+            id: "assault_yinyang",
+
+            region: "Local",
+            serverhost: "Local",
+            location: "Localhost",
+            gamemode: ["assault_yinyang"],
+            player_cap: 80,
+
+            featured: false,
+            unlisted: false,
+            private: false,
+
+            properties: {}
+        },
+        {
+            share_client_server: false,
+            host: process.env.ARRAS_SERVER_HOST_3022 || "localhost:3022",
+            port: 3022,
+            id: "domination",
+
+            region: "Local",
+            serverhost: "Local",
+            location: "Localhost",
+            gamemode: ["domination"],
+            player_cap: 80,
+
+            featured: false,
+            unlisted: false,
+            private: false,
+
+            properties: {}
+        },
+        {
+            share_client_server: false,
+            host: process.env.ARRAS_SERVER_HOST_3023 || "localhost:3023",
+            port: 3023,
+            id: "old_siege",
+
+            region: "Local",
+            serverhost: "Local",
+            location: "Localhost",
+            gamemode: ["old_siege"],
+            player_cap: 80,
+
+            featured: false,
+            unlisted: false,
+            private: false,
+
+            properties: {}
+        },
+        {
+            share_client_server: false,
+            host: process.env.ARRAS_SERVER_HOST_3024 || "localhost:3024",
+            port: 3024,
+            id: "siege_blitz",
+
+            region: "Local",
+            serverhost: "Local",
+            location: "Localhost",
+            gamemode: ["siege_blitz"],
+            player_cap: 80,
+
+            featured: false,
+            unlisted: false,
+            private: false,
+
+            properties: {}
+        },
+        {
+            share_client_server: false,
+            host: process.env.ARRAS_SERVER_HOST_3025 || "localhost:3025",
+            port: 3025,
+            id: "siege_citadel",
+
+            region: "Local",
+            serverhost: "Local",
+            location: "Localhost",
+            gamemode: ["siege_citadel"],
+            player_cap: 80,
+
+            featured: false,
+            unlisted: false,
+            private: false,
+
+            properties: {}
+        },
+        {
+            share_client_server: false,
+            host: process.env.ARRAS_SERVER_HOST_3026 || "localhost:3026",
+            port: 3026,
+            id: "siege_classic",
+
+            region: "Local",
+            serverhost: "Local",
+            location: "Localhost",
+            gamemode: ["siege_classic"],
+            player_cap: 80,
+
+            featured: false,
+            unlisted: false,
+            private: false,
+
+            properties: {}
+        },
+        {
+            share_client_server: false,
+            host: process.env.ARRAS_SERVER_HOST_3027 || "localhost:3027",
+            port: 3027,
+            id: "siege_fortress",
+
+            region: "Local",
+            serverhost: "Local",
+            location: "Localhost",
+            gamemode: ["siege_fortress"],
+            player_cap: 80,
+
+            featured: false,
+            unlisted: false,
+            private: false,
+
+            properties: {}
+        },
+        {
+            share_client_server: false,
+            host: process.env.ARRAS_SERVER_HOST_3028 || "localhost:3028",
+            port: 3028,
+            id: "tag",
+
+            region: "Local",
+            serverhost: "Local",
+            location: "Localhost",
+            gamemode: ["tag"],
+            player_cap: 80,
+
+            featured: false,
+            unlisted: false,
+            private: false,
+
+            properties: {
+                    teams: 4
+            }
+        },
+        {
+            share_client_server: false,
+            host: process.env.ARRAS_SERVER_HOST_3029 || "localhost:3029",
+            port: 3029,
+            id: "limbo",
+
+            region: "Local",
+            serverhost: "Local",
+            location: "Localhost",
+            gamemode: ["limbo"],
+            player_cap: 80,
+
+            featured: false,
+            unlisted: false,
+            private: false,
+
+            properties: {}
+        },
+        {
+            share_client_server: false,
+            host: process.env.ARRAS_SERVER_HOST_3030 || "localhost:3030",
+            port: 3030,
+            id: "nexus",
+
+            region: "Local",
+            serverhost: "Local",
+            location: "Localhost",
+            gamemode: ["nexus"],
+            player_cap: 80,
+
+            featured: false,
+            unlisted: false,
+            private: false,
+
+            properties: {}
+        },
+        {
+            share_client_server: false,
+            host: process.env.ARRAS_SERVER_HOST_3031 || "localhost:3031",
+            port: 3031,
+            id: "tartarus",
+
+            region: "Local",
+            serverhost: "Local",
+            location: "Localhost",
+            gamemode: ["tartarus"],
+            player_cap: 80,
+
+            featured: false,
+            unlisted: false,
+            private: false,
+
+            properties: {}
+        },
+        {
+            share_client_server: false,
+            host: process.env.ARRAS_SERVER_HOST_3032 || "localhost:3032",
+            port: 3032,
+            id: "arms_race",
+
+            region: "Local",
+            serverhost: "Local",
+            location: "Localhost",
+            gamemode: ["arms_race"],
+            player_cap: 80,
+
+            featured: false,
+            unlisted: false,
+            private: false,
+
+            properties: {}
+        },
+        {
+            share_client_server: false,
+            host: process.env.ARRAS_SERVER_HOST_3033 || "localhost:3033",
+            port: 3033,
+            id: "blackout",
+
+            region: "Local",
+            serverhost: "Local",
+            location: "Localhost",
+            gamemode: ["blackout"],
+            player_cap: 80,
+
+            featured: false,
+            unlisted: false,
+            private: false,
+
+            properties: {}
+        },
+        {
+            share_client_server: false,
+            host: process.env.ARRAS_SERVER_HOST_3034 || "localhost:3034",
+            port: 3034,
+            id: "classic",
+
+            region: "Local",
+            serverhost: "Local",
+            location: "Localhost",
+            gamemode: ["classic"],
+            player_cap: 80,
+
+            featured: false,
+            unlisted: false,
+            private: false,
+
+            properties: {}
+        },
+        {
+            share_client_server: false,
+            host: process.env.ARRAS_SERVER_HOST_3035 || "localhost:3035",
+            port: 3035,
+            id: "diep",
+
+            region: "Local",
+            serverhost: "Local",
+            location: "Localhost",
+            gamemode: ["diep"],
+            player_cap: 80,
+
+            featured: false,
+            unlisted: false,
+            private: false,
+
+            properties: {}
+        },
+        {
+            share_client_server: false,
+            host: process.env.ARRAS_SERVER_HOST_3036 || "localhost:3036",
+            port: 3036,
+            id: "old_dreadnoughts",
+
+            region: "Local",
+            serverhost: "Local",
+            location: "Localhost",
+            gamemode: ["old_dreadnoughts"],
+            player_cap: 80,
+
+            featured: false,
+            unlisted: false,
+            private: false,
+
+            properties: {}
+        },
+        {
+            share_client_server: false,
+            host: process.env.ARRAS_SERVER_HOST_3037 || "localhost:3037",
+            port: 3037,
+            id: "fast",
+
+            region: "Local",
+            serverhost: "Local",
+            location: "Localhost",
+            gamemode: ["fast"],
+            player_cap: 80,
+
+            featured: false,
+            unlisted: false,
+            private: false,
+
+            properties: {}
+        },
+        {
+            share_client_server: false,
+            host: process.env.ARRAS_SERVER_HOST_3038 || "localhost:3038",
+            port: 3038,
+            id: "growth_ffa",
+
+            region: "Local",
+            serverhost: "Local",
+            location: "Localhost",
+            gamemode: ["growth"],
+            player_cap: 80,
+
+            featured: false,
+            unlisted: false,
+            private: false,
+
+            properties: {}
+        },
+        {
+            share_client_server: false,
+            host: process.env.ARRAS_SERVER_HOST_3039 || "localhost:3039",
+            port: 3039,
+            id: "march_madness",
+
+            region: "Local",
+            serverhost: "Local",
+            location: "Localhost",
+            gamemode: ["march_madness"],
+            player_cap: 80,
+
+            featured: false,
+            unlisted: false,
+            private: false,
+
+            properties: {}
+        },
+        {
+            share_client_server: false,
+            host: process.env.ARRAS_SERVER_HOST_3040 || "localhost:3040",
+            port: 3040,
+            id: "outbreak",
+
+            region: "Local",
+            serverhost: "Local",
+            location: "Localhost",
+            gamemode: ["outbreak"],
+            player_cap: 80,
+
+            featured: false,
+            unlisted: false,
+            private: false,
+
+            properties: {}
+        },
+        {
+            share_client_server: false,
+            host: process.env.ARRAS_SERVER_HOST_3041 || "localhost:3041",
+            port: 3041,
+            id: "retrograde",
+
+            region: "Local",
+            serverhost: "Local",
+            location: "Localhost",
+            gamemode: ["retrograde"],
+            player_cap: 80,
+
+            featured: false,
+            unlisted: false,
+            private: false,
+
+            properties: {}
+        },
+        {
+            share_client_server: false,
+            host: process.env.ARRAS_SERVER_HOST_3042 || "localhost:3042",
+            port: 3042,
+            id: "space",
+
+            region: "Local",
+            serverhost: "Local",
+            location: "Localhost",
+            gamemode: ["space"],
+            player_cap: 80,
+
+            featured: false,
+            unlisted: false,
+            private: false,
+
+            properties: {}
+        },
+        {
+            share_client_server: false,
+            host: process.env.ARRAS_SERVER_HOST_3043 || "localhost:3043",
+            port: 3043,
+            id: "space_open_tdm",
+
+            region: "Local",
+            serverhost: "Local",
+            location: "Localhost",
+            gamemode: ["space", "open_tdm"],
+            player_cap: 80,
+
+            featured: false,
+            unlisted: false,
+            private: false,
+
+            properties: {
+                    teams: 2
+            }
+        },
+        {
+            share_client_server: false,
+            host: process.env.ARRAS_SERVER_HOST_3044 || "localhost:3044",
+            port: 3044,
+            id: "labyrinth",
+
+            region: "Local",
+            serverhost: "Local",
+            location: "Localhost",
+            gamemode: ["labyrinth"],
+            player_cap: 80,
+
+            featured: false,
+            unlisted: false,
+            private: false,
+
+            properties: {}
+        },
+        {
+            share_client_server: false,
+            host: process.env.ARRAS_SERVER_HOST_3045 || "localhost:3045",
+            port: 3045,
+            id: "pandemic",
+
+            region: "Local",
+            serverhost: "Local",
+            location: "Localhost",
+            gamemode: ["pandemic"],
+            player_cap: 80,
+
+            featured: false,
+            unlisted: false,
+            private: false,
+
+            properties: {}
+        },
         {
             share_client_server: true,
             host: "localhost:3099",
