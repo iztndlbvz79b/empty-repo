@@ -1,0 +1,17 @@
+[package]
+name = "arras_core"
+version = "0.1.0"
+edition = "2021"
+description = "Rust/WASM collision broadphase for Open Source Arras"
+
+[lib]
+crate-type = ["cdylib", "rlib"]
+
+[profile.release]
+panic = "abort"
+opt-level = 3
+lto = true
+codegen-units = 1
+
+[profile.dev]
+panic = "abort"

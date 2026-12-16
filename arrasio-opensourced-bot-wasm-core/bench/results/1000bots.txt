@@ -1,0 +1,4 @@
+ORIGINAL: {"hash":"490a308f","teams":"same","mode":"sandbox","bots":1000,"ticks":200,"entitiesPeak":15013,"entitiesEnd":14713,"avgMs":857.98,"p50":911.7,"p95":1124.95,"max":1308.53,"wasm":false}
+WASM:     {"hash":"490a308f","teams":"same","mode":"sandbox","bots":1000,"ticks":200,"entitiesPeak":15013,"entitiesEnd":14713,"avgMs":251.88,"p50":257.49,"p95":296.53,"max":333.65,"wasm":true}
+ORIGINAL: {"hash":"e9213c0a","teams":"mixed","mode":"sandbox","bots":1000,"ticks":200,"entitiesPeak":7191,"entitiesEnd":7097,"avgMs":181.63,"p50":202.98,"p95":250.61,"max":407.92,"wasm":false}
+WASM:     {"hash":"e9213c0a","teams":"mixed","mode":"sandbox","bots":1000,"ticks":200,"entitiesPeak":7191,"entitiesEnd":7097,"avgMs":72.08,"p50":77.04,"p95":89.71,"max":123.15,"wasm":true}
