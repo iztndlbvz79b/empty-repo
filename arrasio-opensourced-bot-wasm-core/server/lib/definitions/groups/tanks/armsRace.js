@@ -4230,3 +4230,10 @@ if (Config.arms_race) {
 if (Config.teams == 1) {
     removeUpgrades("directordrive", 3, ["underdrive"]);
 };
+
+// Make the Crowbar / Wrench line available in the standard modes (FFA, TDM, Growth, ...).
+// Arms Race already links them through its own tree above.
+if (!Config.arms_race) {
+    addUpgrades("auto3", 3, ["crowbar"]);
+    addUpgrades("crowbar", 3, ["wrench"]);
+};
