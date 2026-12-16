@@ -1,0 +1,5 @@
+{"hash":"d2414396","teams":"mixed","mode":"sandbox","bots":300,"ticks":150,"entitiesPeak":2156,"entitiesEnd":2077,"avgMs":20.89,"p50":21.37,"p95":31.4,"max":37.57,"wasm":false}
+{"hash":"85360d9","teams":"same","mode":"sandbox","bots":300,"ticks":150,"entitiesPeak":4469,"entitiesEnd":4286,"avgMs":102.36,"p50":96.81,"p95":141.4,"max":159.79,"wasm":false}
+{"hash":"fc4ab91f","teams":"mixed","mode":"ffa","bots":300,"ticks":150,"entitiesPeak":2340,"entitiesEnd":2255,"avgMs":29.84,"p50":26.73,"p95":62.77,"max":74.65,"wasm":false}
+{"hash":"f7083e40","teams":"mixed","mode":"growth,tdm","bots":300,"ticks":150,"entitiesPeak":2292,"entitiesEnd":2214,"avgMs":24.96,"p50":22.53,"p95":40.66,"max":48.27,"wasm":false}
+{"hash":"c1640d35","teams":"mixed","mode":"maze","bots":200,"ticks":120,"entitiesPeak":1526,"entitiesEnd":1392,"avgMs":16.72,"p50":15.06,"p95":30.44,"max":33.66,"wasm":false}
