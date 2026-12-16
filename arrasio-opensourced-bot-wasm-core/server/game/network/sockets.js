@@ -820,8 +820,9 @@ class socketManager {
                     return;
                 }
                 const damageTanks = ["destroyer", "annihilator", "hybrid", "sprayer", "streamliner", "triplet", "fighter", "ranger", "gunner"];
-                if (tankChoice !== "random" && !damageTanks.includes(tankChoice)) {
-                    socket.talk("m", Config.popup_message_duration, "Choose a valid damage tank.");
+                const botTankChoices = [...damageTanks, "booster"];
+                if (tankChoice !== "random" && !botTankChoices.includes(tankChoice)) {
+                    socket.talk("m", Config.popup_message_duration, "Choose a valid bot tank.");
                     return;
                 }
                 const teamNumber = Number(teamChoice);
